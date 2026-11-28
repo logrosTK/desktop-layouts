@@ -1,0 +1,8 @@
+/.tools/
+/dist/
+/.qa/
+/桌面布局助手.exe
+*.user
+*.log
+layouts.xml*
+desktop-layouts-backup*.xml
